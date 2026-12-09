@@ -1,0 +1,19 @@
+{
+  "sweep_finished": "2026-12-09",
+  "boards_found": 24164,
+  "boards_read": 23173,
+  "boards_with_listings": 15222,
+  "listings_read": 360017,
+  "passed_all_checks": 172,
+  "passed_breakdown": {
+    "remote_open_from_nigeria": 106,
+    "based_in_nigeria": 66
+  },
+  "remote_open_by_rule": {
+    "names_nigeria_or_africa": 4,
+    "emea": 16,
+    "worldwide": 86,
+    "likely": 0
+  },
+  "listings_flagged_as_likely_scam": 525
+}

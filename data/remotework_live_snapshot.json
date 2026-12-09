@@ -1,0 +1,19 @@
+{
+  "snapshot_date": "2026-12-08",
+  "remote_roles_open_from_nigeria": 1163,
+  "employers": 503,
+  "names_nigeria_or_africa": 423,
+  "worldwide": 402,
+  "emea": 138,
+  "likely": 200,
+  "jobs_based_in_nigeria": 1455,
+  "jobs_abroad_with_relocation": 493,
+  "entry_level_remote": 70,
+  "remote_with_salary_posted": 150,
+  "demand_30d": {
+    "apply_clicks": 12660,
+    "people_who_applied": 8339,
+    "job_page_views": 29611,
+    "jobs_listed": 2471
+  }
+}
