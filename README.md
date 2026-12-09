@@ -36,7 +36,7 @@ All figures are aggregate counts. There is no personal data and no job text.
    - or based in Nigeria.
    Remote roles limited to other countries or regions fail. So do listings older than a year, talent pools, and listings that fail scam checks (pay-to-apply, task apps, unpaid "commission only" roles).
 4. **Second read.** Boards with at least one passing listing were read again with the full RemoteWork pipeline, and the 172 figure comes from that second read.
-5. **Demand.** Apply clicks are presses of the Apply button on RemoteWork job pages (one person can press several), grouped by job title into role groups.
+5. **Demand.** Apply clicks are presses of the Apply button on RemoteWork job pages, counted once per person per job per half hour, with crawlers excluded. They are grouped into role groups by job title.
 
 **Limits**
 - Common Crawl doesn't cover every company, and some applicant tracking systems (Workday, iCIMS, Oracle) aren't in the platform table.
